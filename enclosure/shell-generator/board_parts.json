@@ -1,0 +1,1382 @@
+{
+"edge": [
+-0.05,
+-0.05,
+182.05,
+136.05
+],
+"fp": {
+"Q1": {
+"box": [
+28.865,
+7.275,
+39.715,
+27.965
+],
+"at": [
+31.75,
+26.67
+],
+"rot": 0.0,
+"val": "FQPF47P06",
+"fpid": "TO-220F-3_Horizontal_TabDown",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Package_TO_SOT_THT.3dshapes/TO-220F-3_Horizontal_TabDown.step"
+]
+},
+"Q2": {
+"box": [
+131.845,
+72.605,
+136.675,
+79.795
+],
+"at": [
+134.62,
+78.74
+],
+"rot": 90.0,
+"val": "2N7000",
+"fpid": "TO-92_Inline_Wide",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Package_TO_SOT_THT.3dshapes/TO-92_Inline_Wide.step"
+]
+},
+"Q5": {
+"box": [
+94.195,
+18.815,
+101.385,
+23.645
+],
+"at": [
+95.25,
+21.59
+],
+"rot": 0.0,
+"val": "2N7000",
+"fpid": "TO-92_Inline_Wide",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Package_TO_SOT_THT.3dshapes/TO-92_Inline_Wide.step"
+]
+},
+"MOD4": {
+"box": [
+51.685,
+78.105,
+55.315,
+94.435
+],
+"at": [
+53.5,
+92.62
+],
+"rot": 180.0,
+"val": "5V BUCK WAV-29035",
+"fpid": "PinSocket_1x06_P2.54mm_Vertical",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x06_P2.54mm_Vertical.step"
+]
+},
+"R13": {
+"box": [
+118.285,
+96.245,
+128.095,
+99.335
+],
+"at": [
+119.38,
+97.79
+],
+"rot": 0.0,
+"val": "4k7",
+"fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step"
+]
+},
+"D7": {
+"box": [
+35.435,
+31.375,
+48.385,
+34.665
+],
+"at": [
+36.83,
+33.02
+],
+"rot": 0.0,
+"val": "1N4744A 15V",
+"fpid": "D_DO-41_SOD81_P10.16mm_Horizontal",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Diode_THT.3dshapes/D_DO-41_SOD81_P10.16mm_Horizontal.step"
+]
+},
+"C4": {
+"box": [
+31.66,
+71.47,
+34.38,
+78.39
+],
+"at": [
+33.02,
+74.93
+],
+"rot": 90.0,
+"val": "100n",
+"fpid": "C_Disc_D5.0mm_W2.5mm_P5.08mm",
+"back": false,
+"models": []
+},
+"C28": {
+"box": [
+96.867,
+60.053,
+103.755,
+66.947
+],
+"at": [
+99.06,
+63.5
+],
+"rot": 0.0,
+"val": "100u 16V",
+"fpid": "CP_Radial_D6.3mm_P2.50mm",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D6.3mm_P2.50mm.step"
+]
+},
+"C23": {
+"box": [
+104.49,
+81.19,
+111.41,
+83.91
+],
+"at": [
+107.95,
+82.55
+],
+"rot": 0.0,
+"val": "100n",
+"fpid": "C_Disc_D5.0mm_W2.5mm_P5.08mm",
+"back": false,
+"models": []
+},
+"C3": {
+"box": [
+39.717,
+63.863,
+46.605,
+70.757
+],
+"at": [
+41.91,
+67.31
+],
+"rot": 0.0,
+"val": "100u 16V",
+"fpid": "CP_Radial_D6.3mm_P2.50mm",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D6.3mm_P2.50mm.step"
+]
+},
+"R35": {
+"box": [
+141.145,
+94.975,
+150.955,
+98.065
+],
+"at": [
+142.24,
+96.52
+],
+"rot": 0.0,
+"val": "220R",
+"fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step"
+]
+},
+"R49": {
+"box": [
+49.705,
+68.305,
+59.515,
+71.395
+],
+"at": [
+50.8,
+69.85
+],
+"rot": 0.0,
+"val": "10k",
+"fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step"
+]
+},
+"J1": {
+"box": [
+8.87,
+16.39,
+17.99,
+26.79
+],
+"at": [
+13.43,
+24.13
+],
+"rot": 90.0,
+"val": "KF128-5.08-2P 12V IN",
+"fpid": "TerminalBlock_KF128-5.08-2P",
+"back": false,
+"models": []
+},
+"J6": {
+"box": [
+169.04,
+109.04,
+178.96,
+124.96
+],
+"at": [
+174.0,
+112.0
+],
+"rot": -90.0,
+"val": "282837-3 PROBES 2",
+"fpid": "TerminalBlock_TE_282837-3_P5.00mm",
+"back": false,
+"models": []
+},
+"C18": {
+"box": [
+95.998,
+94.998,
+101.585,
+100.582
+],
+"at": [
+97.79,
+97.79
+],
+"rot": 0.0,
+"val": "10u 16V",
+"fpid": "CP_Radial_D5.0mm_P2.00mm",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D5.0mm_P2.00mm.step"
+]
+},
+"E1": {
+"box": [
+169.228,
+70.162,
+176.215,
+77.158
+],
+"at": [
+172.72,
+73.66
+],
+"rot": 0.0,
+"val": "EARTH BOND M3",
+"fpid": "MountingHole_3.2mm_M3_Pad_Via",
+"back": false,
+"models": []
+},
+"R26": {
+"box": [
+146.225,
+74.655,
+156.035,
+77.745
+],
+"at": [
+147.32,
+76.2
+],
+"rot": 0.0,
+"val": "100k",
+"fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step"
+]
+},
+"R11": {
+"box": [
+60.685,
+77.645,
+63.775,
+87.455
+],
+"at": [
+62.23,
+86.36
+],
+"rot": 90.0,
+"val": "10k",
+"fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step"
+]
+},
+"R31": {
+"box": [
+114.025,
+48.435,
+117.115,
+58.245
+],
+"at": [
+115.57,
+57.15
+],
+"rot": 90.0,
+"val": "1k",
+"fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step"
+]
+},
+"TP16": {
+"box": [
+119.108,
+77.192,
+122.195,
+80.288
+],
+"at": [
+120.65,
+78.74
+],
+"rot": 0.0,
+"val": "SENSOR_EN",
+"fpid": "TestPoint_THTPad_D2.0mm_Drill1.0mm",
+"back": false,
+"models": []
+},
+"TP8": {
+"box": [
+119.108,
+105.132,
+122.195,
+108.228
+],
+"at": [
+120.65,
+106.68
+],
+"rot": 0.0,
+"val": "GND",
+"fpid": "TestPoint_THTPad_D2.0mm_Drill1.0mm",
+"back": false,
+"models": []
+},
+"R25": {
+"box": [
+103.955,
+11.605,
+107.045,
+21.415
+],
+"at": [
+105.5,
+20.32
+],
+"rot": 90.0,
+"val": "10k",
+"fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step"
+]
+},
+"TP4": {
+"box": [
+46.676,
+54.423,
+49.764,
+57.519
+],
+"at": [
+48.219,
+55.971
+],
+"rot": 0.0,
+"val": "5V_AON",
+"fpid": "TestPoint_THTPad_D2.0mm_Drill1.0mm",
+"back": false,
+"models": []
+},
+"J3": {
+"box": [
+137.735,
+14.215,
+177.225,
+56.905
+],
+"at": [
+157.48,
+35.56
+],
+"rot": 0.0,
+"val": "SIM7600G-H 4G",
+"fpid": "Module_SIM7600X_2x1x13_Row35.56mm",
+"back": false,
+"models": []
+},
+"R14": {
+"box": [
+141.145,
+81.005,
+150.955,
+84.095
+],
+"at": [
+142.24,
+82.55
+],
+"rot": 0.0,
+"val": "2k2",
+"fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step"
+]
+},
+"R8": {
+"box": [
+44.625,
+97.515,
+54.435,
+100.605
+],
+"at": [
+45.72,
+99.06
+],
+"rot": 0.0,
+"val": "4k7",
+"fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step"
+]
+},
+"R12": {
+"box": [
+59.415,
+90.345,
+62.505,
+100.155
+],
+"at": [
+60.96,
+99.06
+],
+"rot": 90.0,
+"val": "220R",
+"fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step"
+]
+},
+"Q4": {
+"box": [
+77.125,
+9.815,
+87.975,
+30.505
+],
+"at": [
+80.01,
+29.21
+],
+"rot": 0.0,
+"val": "FQPF47P06",
+"fpid": "TO-220F-3_Horizontal_TabDown",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Package_TO_SOT_THT.3dshapes/TO-220F-3_Horizontal_TabDown.step"
+]
+},
+"R48": {
+"box": [
+132.255,
+60.685,
+142.065,
+63.775
+],
+"at": [
+133.35,
+62.23
+],
+"rot": 0.0,
+"val": "100k",
+"fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step"
+]
+},
+"C30": {
+"box": [
+29.993,
+47.294,
+38.585,
+55.886
+],
+"at": [
+34.29,
+53.34
+],
+"rot": 90.0,
+"val": "220u 35V",
+"fpid": "CP_Radial_D8.0mm_P3.50mm",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D8.0mm_P3.50mm.step"
+]
+},
+"TP7": {
+"box": [
+23.858,
+34.012,
+26.945,
+37.108
+],
+"at": [
+25.4,
+35.56
+],
+"rot": 0.0,
+"val": "GND",
+"fpid": "TestPoint_THTPad_D2.0mm_Drill1.0mm",
+"back": false,
+"models": []
+},
+"R32": {
+"box": [
+130.535,
+47.165,
+133.625,
+56.975
+],
+"at": [
+132.08,
+55.88
+],
+"rot": 90.0,
+"val": "1k",
+"fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step"
+]
+},
+"J2": {
+"box": [
+69.33,
+46.47,
+93.23,
+100.85
+],
+"at": [
+72.39,
+49.53
+],
+"rot": 0.0,
+"val": "ESP32-S3-PICO",
+"fpid": "Module_ESP32-S3-Pico_2x20_Row17.78mm",
+"back": false,
+"models": []
+},
+"TP2": {
+"box": [
+56.878,
+40.362,
+59.965,
+43.458
+],
+"at": [
+58.42,
+41.91
+],
+"rot": 0.0,
+"val": "12V_PROTECTED",
+"fpid": "TestPoint_THTPad_D2.0mm_Drill1.0mm",
+"back": false,
+"models": []
+},
+"J5": {
+"box": [
+169.04,
+87.04,
+178.96,
+102.96
+],
+"at": [
+174.0,
+90.0
+],
+"rot": -90.0,
+"val": "282837-3 PROBES",
+"fpid": "TerminalBlock_TE_282837-3_P5.00mm",
+"back": false,
+"models": []
+},
+"TP17": {
+"box": [
+157.208,
+103.862,
+160.295,
+106.958
+],
+"at": [
+158.75,
+105.41
+],
+"rot": 0.0,
+"val": "MODEM_PWK",
+"fpid": "TestPoint_THTPad_D2.0mm_Drill1.0mm",
+"back": false,
+"models": []
+},
+"C34": {
+"box": [
+129.45,
+33.37,
+132.17,
+40.29
+],
+"at": [
+130.81,
+36.83
+],
+"rot": 90.0,
+"val": "100n",
+"fpid": "C_Disc_D5.0mm_W2.5mm_P5.08mm",
+"back": false,
+"models": []
+},
+"D1": {
+"box": [
+46.765,
+13.145,
+59.915,
+17.335
+],
+"at": [
+48.26,
+15.24
+],
+"rot": 0.0,
+"val": "P6KE18A",
+"fpid": "D_DO-15_P10.16mm_Horizontal",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Diode_THT.3dshapes/D_DO-15_P10.16mm_Horizontal.step"
+]
+},
+"TP10": {
+"box": [
+34.018,
+96.242,
+37.105,
+99.338
+],
+"at": [
+35.56,
+97.79
+],
+"rot": 0.0,
+"val": "I2C_SCL",
+"fpid": "TestPoint_THTPad_D2.0mm_Drill1.0mm",
+"back": false,
+"models": []
+},
+"TP15": {
+"box": [
+112.758,
+17.502,
+115.845,
+20.598
+],
+"at": [
+114.3,
+19.05
+],
+"rot": 0.0,
+"val": "MODEM_EN",
+"fpid": "TestPoint_THTPad_D2.0mm_Drill1.0mm",
+"back": false,
+"models": []
+},
+"C33": {
+"box": [
+66.39,
+35.47,
+73.31,
+38.19
+],
+"at": [
+69.85,
+36.83
+],
+"rot": 0.0,
+"val": "1u 50V",
+"fpid": "C_Disc_D5.0mm_W2.5mm_P5.08mm",
+"back": false,
+"models": []
+},
+"J12": {
+"box": [
+8.87,
+36.71,
+17.99,
+47.11
+],
+"at": [
+13.43,
+44.45
+],
+"rot": 90.0,
+"val": "KF128-5.08-2P 12V OUT",
+"fpid": "TerminalBlock_KF128-5.08-2P",
+"back": false,
+"models": []
+},
+"F2": {
+"box": [
+143.56,
+88.56,
+151.08,
+91.78
+],
+"at": [
+147.32,
+90.17
+],
+"rot": 0.0,
+"val": "MF-R010",
+"fpid": "Fuse_Bourns_MF-R010_P5.1mm",
+"back": false,
+"models": []
+},
+"C17": {
+"box": [
+96.43,
+48.61,
+99.15,
+55.53
+],
+"at": [
+97.79,
+52.07
+],
+"rot": 90.0,
+"val": "100n",
+"fpid": "C_Disc_D5.0mm_W2.5mm_P5.08mm",
+"back": false,
+"models": []
+},
+"R29": {
+"box": [
+92.885,
+26.395,
+102.695,
+29.485
+],
+"at": [
+93.98,
+27.94
+],
+"rot": 0.0,
+"val": "10k",
+"fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step"
+]
+},
+"TP5": {
+"box": [
+105.138,
+51.792,
+108.225,
+54.888
+],
+"at": [
+106.68,
+53.34
+],
+"rot": 0.0,
+"val": "3V3_AON",
+"fpid": "TestPoint_THTPad_D2.0mm_Drill1.0mm",
+"back": false,
+"models": []
+},
+"R23": {
+"box": [
+33.195,
+39.095,
+43.005,
+42.185
+],
+"at": [
+34.29,
+40.64
+],
+"rot": 0.0,
+"val": "100k",
+"fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step"
+]
+},
+"D8": {
+"box": [
+156.86,
+86.09,
+163.18,
+96.79
+],
+"at": [
+160.02,
+91.44
+],
+"rot": 90.0,
+"val": "GDT 90V 2026-09-C2LF",
+"fpid": "GDT_Bourns_2026_3E_P4.4mm",
+"back": false,
+"models": []
+},
+"R24": {
+"box": [
+62.405,
+29.455,
+72.215,
+32.545
+],
+"at": [
+63.5,
+31.0
+],
+"rot": 0.0,
+"val": "100k",
+"fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step"
+]
+},
+"R30": {
+"box": [
+124.185,
+48.435,
+127.275,
+58.245
+],
+"at": [
+125.73,
+57.15
+],
+"rot": 90.0,
+"val": "1k",
+"fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step"
+]
+},
+"D6": {
+"box": [
+106.455,
+67.755,
+119.605,
+71.945
+],
+"at": [
+107.95,
+69.85
+],
+"rot": 0.0,
+"val": "P6KE6.8A",
+"fpid": "D_DO-15_P10.16mm_Horizontal",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Diode_THT.3dshapes/D_DO-15_P10.16mm_Horizontal.step"
+]
+},
+"R34": {
+"box": [
+130.985,
+66.655,
+140.795,
+69.745
+],
+"at": [
+132.08,
+68.2
+],
+"rot": 0.0,
+"val": "100k",
+"fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step"
+]
+},
+"J20": {
+"box": [
+4.33,
+71.0,
+13.45,
+81.4
+],
+"at": [
+8.89,
+78.74
+],
+"rot": 90.0,
+"val": "KF128-5.08-2P SERVICE REED",
+"fpid": "TerminalBlock_KF128-5.08-2P",
+"back": false,
+"models": []
+},
+"R5": {
+"box": [
+106.855,
+28.935,
+116.665,
+32.025
+],
+"at": [
+107.95,
+30.48
+],
+"rot": 0.0,
+"val": "100k",
+"fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step"
+]
+},
+"TP3": {
+"box": [
+116.568,
+37.822,
+119.655,
+40.918
+],
+"at": [
+118.11,
+39.37
+],
+"rot": 0.0,
+"val": "12V_MODEM_SW",
+"fpid": "TestPoint_THTPad_D2.0mm_Drill1.0mm",
+"back": false,
+"models": []
+},
+"MOD2": {
+"box": [
+53.63,
+107.13,
+83.55,
+126.25
+],
+"at": [
+59.69,
+123.19
+],
+"rot": 0.0,
+"val": "DS3231 Adafruit 5188 STEMMA QT",
+"fpid": "Module_DS3231_1x08_2xM2.5",
+"back": false,
+"models": []
+},
+"R33": {
+"box": [
+169.085,
+60.685,
+178.895,
+63.775
+],
+"at": [
+170.18,
+62.23
+],
+"rot": 0.0,
+"val": "1k",
+"fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step"
+]
+},
+"C31": {
+"box": [
+121.667,
+20.107,
+132.255,
+30.693
+],
+"at": [
+124.46,
+25.4
+],
+"rot": 0.0,
+"val": "470u 35V",
+"fpid": "CP_Radial_D10.0mm_P5.00mm",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D10.0mm_P5.00mm.step"
+]
+},
+"R27": {
+"box": [
+157.205,
+61.135,
+160.295,
+70.945
+],
+"at": [
+158.75,
+69.85
+],
+"rot": 90.0,
+"val": "100k",
+"fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step"
+]
+},
+"TP9": {
+"box": [
+44.178,
+127.992,
+47.265,
+131.088
+],
+"at": [
+45.72,
+129.54
+],
+"rot": 0.0,
+"val": "I2C_SDA",
+"fpid": "TestPoint_THTPad_D2.0mm_Drill1.0mm",
+"back": false,
+"models": []
+},
+"U3": {
+"box": [
+97.185,
+71.815,
+103.475,
+75.505
+],
+"at": [
+100.33,
+73.66
+],
+"rot": 0.0,
+"val": "AP2281-3WG-7",
+"fpid": "SOT-23-6_HandSolder_Long",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step"
+]
+},
+"TP12": {
+"box": [
+105.138,
+42.902,
+108.225,
+45.998
+],
+"at": [
+106.68,
+44.45
+],
+"rot": 0.0,
+"val": "MODEM_TX",
+"fpid": "TestPoint_THTPad_D2.0mm_Drill1.0mm",
+"back": false,
+"models": []
+},
+"H1": {
+"box": [
+1.508,
+1.502,
+8.495,
+8.498
+],
+"at": [
+5.0,
+5.0
+],
+"rot": 0.0,
+"val": "MountingHole_3.2mm_M3",
+"fpid": "MountingHole_3.2mm_M3",
+"back": false,
+"models": []
+},
+"TP14": {
+"box": [
+59.418,
+59.412,
+62.505,
+62.508
+],
+"at": [
+60.96,
+60.96
+],
+"rot": 0.0,
+"val": "RTC_WAKE",
+"fpid": "TestPoint_THTPad_D2.0mm_Drill1.0mm",
+"back": false,
+"models": []
+},
+"TP11": {
+"box": [
+125.458,
+87.352,
+128.545,
+90.448
+],
+"at": [
+127.0,
+88.9
+],
+"rot": 0.0,
+"val": "ONEWIRE_BUS",
+"fpid": "TestPoint_THTPad_D2.0mm_Drill1.0mm",
+"back": false,
+"models": []
+},
+"H2": {
+"box": [
+173.508,
+1.502,
+180.495,
+8.498
+],
+"at": [
+177.0,
+5.0
+],
+"rot": 0.0,
+"val": "MountingHole_3.2mm_M3",
+"fpid": "MountingHole_3.2mm_M3",
+"back": false,
+"models": []
+},
+"R7": {
+"box": [
+37.005,
+74.655,
+46.815,
+77.745
+],
+"at": [
+38.1,
+76.2
+],
+"rot": 0.0,
+"val": "4k7",
+"fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step"
+]
+},
+"H4": {
+"box": [
+173.508,
+127.502,
+180.495,
+134.498
+],
+"at": [
+177.0,
+131.0
+],
+"rot": 0.0,
+"val": "MountingHole_3.2mm_M3",
+"fpid": "MountingHole_3.2mm_M3",
+"back": false,
+"models": []
+},
+"R4": {
+"box": [
+108.125,
+61.955,
+117.935,
+65.045
+],
+"at": [
+109.22,
+63.5
+],
+"rot": 0.0,
+"val": "100k",
+"fpid": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step"
+]
+},
+"H3": {
+"box": [
+1.508,
+127.502,
+8.495,
+134.498
+],
+"at": [
+5.0,
+131.0
+],
+"rot": 0.0,
+"val": "MountingHole_3.2mm_M3",
+"fpid": "MountingHole_3.2mm_M3",
+"back": false,
+"models": []
+},
+"TP13": {
+"box": [
+96.248,
+37.822,
+99.335,
+40.918
+],
+"at": [
+97.79,
+39.37
+],
+"rot": 0.0,
+"val": "MODEM_RX",
+"fpid": "TestPoint_THTPad_D2.0mm_Drill1.0mm",
+"back": false,
+"models": []
+},
+"Q3": {
+"box": [
+148.355,
+63.715,
+153.185,
+70.905
+],
+"at": [
+151.13,
+69.85
+],
+"rot": 90.0,
+"val": "2N7000",
+"fpid": "TO-92_Inline_Wide",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Package_TO_SOT_THT.3dshapes/TO-92_Inline_Wide.step"
+]
+},
+"D10": {
+"box": [
+141.145,
+111.735,
+150.955,
+114.325
+],
+"at": [
+142.24,
+113.03
+],
+"rot": 0.0,
+"val": "BAT85",
+"fpid": "D_DO-35_SOD27_P7.62mm_Horizontal",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Diode_THT.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+]
+},
+"TP6": {
+"box": [
+116.568,
+86.082,
+119.655,
+89.178
+],
+"at": [
+118.11,
+87.63
+],
+"rot": 0.0,
+"val": "3V3_SW",
+"fpid": "TestPoint_THTPad_D2.0mm_Drill1.0mm",
+"back": false,
+"models": []
+},
+"J11": {
+"box": [
+117.145,
+113.755,
+123.325,
+117.385
+],
+"at": [
+118.96,
+115.57
+],
+"rot": 90.0,
+"val": "1-WIRE STRONG PU",
+"fpid": "PinHeader_1x02_P2.54mm_Vertical",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step"
+]
+},
+"D11": {
+"box": [
+134.795,
+101.575,
+144.605,
+104.165
+],
+"at": [
+135.89,
+102.87
+],
+"rot": 0.0,
+"val": "BAT85",
+"fpid": "D_DO-35_SOD27_P7.62mm_Horizontal",
+"back": false,
+"models": [
+"${KICAD10_3DMODEL_DIR}/Diode_THT.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+]
+}
+}
+}

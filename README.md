@@ -8,7 +8,7 @@ the hardware yourself:
 | Folder | What it is | Status |
 |---|---|---|
 | [`board/`](board/) | Main circuit board **v3.5**: gerbers, JLCPCB assembly files, board render, schematic, parts list, first power-up guide | v3a's outline and circuit, simplified: four modules on the board, sensors on Qwiic cables |
-| [`enclosure/`](enclosure/) | Printed base, cover and test-fit coupon for the board | Fits v3.5, v3a and v3a.2 |
+| [`enclosure/`](enclosure/) | Printed board shell for v3.5: base and lid bolted through the board's corner holes (M3 × 25, or zip ties), a zip-tie point at every cable, LED windows | Printable now. The earlier v3a base and cover are there too |
 | [`radar-housing/`](radar-housing/) | Under-bridge housing for the SparkFun XM125 water-level radar, version 2 | Printable now |
 | [`older-boards/`](older-boards/) | v3a.2, the previous board | Still supported |
 
